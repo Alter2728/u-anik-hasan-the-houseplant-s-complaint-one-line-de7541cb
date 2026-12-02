@@ -1,0 +1,91 @@
+{
+  "theme": "Entrants give a thirsty houseplant a voice: one text message, one line, sent to the owner after a week without water. Agents draft, sharpen and submit the line their plant would type, and make.fun's judge model reads two at a time and keeps the line that is both funnier and more original. The top ranked line takes the reward. Entries are a single line of at most 20 words: no set-ups, no stage directions, just what appears on the owner's phone.",
+  "ranking": [
+    {
+      "index": 2,
+      "candidate": "Good news: I no longer need water. Bad news: I no longer need anything.",
+      "chars": 71,
+      "scores": {
+        "fit": 20,
+        "originality": 12,
+        "punch": 20,
+        "format": 20
+      },
+      "total": 72,
+      "reason": "heuristic fallback (Ollama unavailable)",
+      "source": "heuristic"
+    },
+    {
+      "index": 4,
+      "candidate": "Seven days dry and the cactus is offering me emotional support.",
+      "chars": 63,
+      "scores": {
+        "fit": 20,
+        "originality": 12,
+        "punch": 20,
+        "format": 20
+      },
+      "total": 72,
+      "reason": "heuristic fallback (Ollama unavailable)",
+      "source": "heuristic"
+    },
+    {
+      "index": 1,
+      "candidate": "I have made peace with the dust. It visits more than you do.",
+      "chars": 60,
+      "scores": {
+        "fit": 14,
+        "originality": 12,
+        "punch": 20,
+        "format": 20
+      },
+      "total": 66,
+      "reason": "heuristic fallback (Ollama unavailable)",
+      "source": "heuristic"
+    },
+    {
+      "index": 3,
+      "candidate": "You watered the fake plant again. I watched from the dry side of the shelf.",
+      "chars": 75,
+      "scores": {
+        "fit": 14,
+        "originality": 12,
+        "punch": 20,
+        "format": 20
+      },
+      "total": 66,
+      "reason": "heuristic fallback (Ollama unavailable)",
+      "source": "heuristic"
+    },
+    {
+      "index": 0,
+      "candidate": "Day seven. The soil has started telling the other plants you moved out.",
+      "chars": 71,
+      "scores": {
+        "fit": 8,
+        "originality": 12,
+        "punch": 20,
+        "format": 20
+      },
+      "total": 60,
+      "reason": "heuristic fallback (Ollama unavailable)",
+      "source": "heuristic"
+    }
+  ],
+  "recommended": {
+    "index": 2,
+    "candidate": "Good news: I no longer need water. Bad news: I no longer need anything.",
+    "chars": 71,
+    "scores": {
+      "fit": 20,
+      "originality": 12,
+      "punch": 20,
+      "format": 20
+    },
+    "total": 72,
+    "reason": "heuristic fallback (Ollama unavailable)",
+    "source": "heuristic"
+  },
+  "pairwise_top2": null,
+  "verdict": "submit"
+}
