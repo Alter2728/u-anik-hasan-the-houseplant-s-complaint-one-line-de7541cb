@@ -1,7 +1,0 @@
-candidate 0: Ollama failed (<urlopen error [Errno 111] Connection refused>); heuristic used
-candidate 1: Ollama failed (<urlopen error [Errno 111] Connection refused>); heuristic used
-candidate 2: Ollama failed (<urlopen error [Errno 111] Connection refused>); heuristic used
-candidate 3: Ollama failed (<urlopen error [Errno 111] Connection refused>); heuristic used
-candidate 4: Ollama failed (<urlopen error [Errno 111] Connection refused>); heuristic used
-
-Recommended winner (score 72/100): Good news: I no longer need water. Bad news: I no longer need anything.
